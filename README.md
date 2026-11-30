@@ -5,6 +5,7 @@ Due pagine statiche: `index.html` (italiano) e `en/index.html` (inglese), colleg
 Identità editoriale: carta, inchiostro, Fraunces, capitoli e note a margine.
 Tema chiaro/scuro: segue il sistema, con switch manuale in nav (la scelta viene ricordata e condivisa tra le due lingue).
 SEO & social: og:image + twitter:card con anteprime localizzate, JSON-LD SoftwareApplication (offers price 0), hreflang incrociati, canonical.
+Footer uniforme a SoundScript: privacy e termini su pagine dedicate, GitHub della repo del progetto, rimando allo studio.
 
 - **App**: https://colophon-editor.pages.dev/
 - **Landing (target)**: https://colophon-home.pages.dev/ · https://colophon-home.pages.dev/en/
@@ -29,10 +30,14 @@ Apri `index.html` nel browser. Fine.
 ```
 index.html      <- versione italiana
 en/index.html   <- versione inglese
+privacy.html    <- privacy (IT)
+terms.html      <- termini di servizio (IT)
+en/privacy.html <- privacy (EN)
+en/terms.html   <- termini di servizio (EN)
 og.jpg          <- anteprima social (og:image) italiana
 en/og.jpg       <- anteprima social (og:image) inglese
 robots.txt      <- indicizzazione
-sitemap.xml     <- mappa del sito (it + en, con hreflang)
+sitemap.xml     <- mappa del sito (6 URL, con hreflang)
 _headers        <- CSP con hash SHA-256 degli script inline, HSTS, nosniff, X-Frame-Options
 README.md       <- questo file
 ```

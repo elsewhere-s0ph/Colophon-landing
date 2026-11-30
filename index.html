@@ -255,6 +255,8 @@
   .foot-links { display: flex; gap: 1.6rem; flex-wrap: wrap; justify-content: center; }
   .foot-links a { color: var(--ink-soft); text-decoration: none; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: .72rem; transition: color .15s; }
   .foot-links a:hover { color: var(--accent); }
+  .studio-link { color: inherit; text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--hairline); padding-bottom: 1px; transition: color .15s, border-color .15s; }
+  .studio-link:hover { color: var(--accent); border-color: var(--accent); }
   @media (min-width: 768px) { .foot-bottom { flex-direction: row; justify-content: space-between; } }
 
   /* --- Reveal allo scroll --- */
@@ -594,11 +596,11 @@
     Questa pagina è composta in <em>Fraunces</em> e servita senza server, come piace a noi.
   </p>
   <div class="foot-bottom">
-    <p>© 2026 Little Elsewhere — un editor, zero server, tutti i libri.</p>
+    <p>© 2026 Colophon — un editor, zero server, tutti i libri · Un progetto di <a class="studio-link" href="https://littlelsewhere.pages.dev/" target="_blank" rel="noopener"><strong>Little Elsewhere</strong> <span aria-hidden="true">↗</span></a></p>
     <nav class="foot-links">
-      <a href="https://colophon-editor.pages.dev/" target="_blank" rel="noopener">Colophon</a>
-      <a href="https://soundscript-home.pages.dev/" target="_blank" rel="noopener">SoundScript</a>
-      <a href="https://github.com/elsewhere-s0ph" target="_blank" rel="noopener">GitHub</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="terms.html">Termini di servizio</a>
+      <a href="https://github.com/elsewhere-s0ph/Colophon" target="_blank" rel="noopener">GitHub</a>
     </nav>
   </div>
 </footer>
@@ -667,5 +669,3 @@
 </script>
 </body>
 </html>
-
-
