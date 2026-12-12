@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Colophon — Your EPUB editor, in the browser</title>
-<meta name="description" content="Colophon is an EPUB editor that lives entirely in your browser: metadata, typography, footnotes, OCR, images and accessibility. No account, no uploads — your book never leaves your device." />
+<meta name="description" content="Colophon is an EPUB editor that lives entirely in your browser: metadata, typography, footnotes, OCR, images and accessibility. No account, no uploads — your book never leaves your device. Also available as a native Android app (APK)." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#f8f2e7" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#191611" media="(prefers-color-scheme: dark)" />
@@ -229,6 +229,21 @@
   .install-grid li { color: var(--ink-soft); line-height: 1.65; font-size: .97rem; }
   .install-grid li strong { color: var(--ink); }
 
+  /* --- APK Android: download nativo --- */
+  .apk-dl { margin-top: 1.2rem; display: grid; gap: .45rem; justify-items: start; }
+  .apk-dl .btn-apk { width: 100%; max-width: 20rem; }
+  .btn-apk { background: var(--accent); color: #f8f2e7; border-radius: 2px; padding: 1rem 1.6rem; font-weight: 700; letter-spacing: .05em; font-size: .95rem; text-decoration: none; font-family: var(--font-sans); display: inline-block; text-align: center; transition: filter .15s; }
+  .btn-apk:hover { filter: brightness(1.12); }
+  :root[data-theme="dark"] .btn-apk { color: #10201f; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-apk { color: #10201f; } }
+  .badge-new { display: inline-block; margin-left: .5rem; vertical-align: .15em; font-family: var(--font-sans); font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #191611; background: var(--amber-fill); padding: .18rem .5rem; border-radius: 2px; }
+  .apk-meta { font-size: .78rem; color: var(--ink-soft); letter-spacing: .02em; line-height: 1.6; }
+  .apk-meta b { color: var(--ink); }
+  .apk-teaser { margin-top: 1.6rem; font-size: .95rem; color: var(--ink-soft); text-align: center; }
+  .apk-teaser .fl { color: var(--amber); }
+  .apk-teaser strong { color: var(--ink); }
+  .apk-teaser a { color: var(--accent); font-weight: 700; text-underline-offset: 3px; }
+
   /* --- FAQ: note a margine --- */
   .faq-list { max-width: 46rem; margin: 3rem auto 0; }
   details.faq { border-top: 1px solid var(--hairline); padding: 1.25rem 0; }
@@ -273,10 +288,10 @@
   "@type": "SoftwareApplication",
   "name": "Colophon",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
+  "operatingSystem": "Web browser, Android 5.0+",
   "inLanguage": "en",
   "url": "https://colophon-editor.pages.dev/",
-  "description": "Colophon is an EPUB editor that runs entirely in the browser: metadata, typographic cleanup, footnotes, OCR, image optimization, EPUB 3 and accessibility. No account, no upload — the book stays yours.",
+  "description": "Colophon is an EPUB editor that runs entirely in the browser: metadata, typographic cleanup, footnotes, OCR, image optimization, EPUB 3 and accessibility. No account, no upload — the book stays yours. Also available as a native Android app (APK).",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "featureList": ["EPUB metadata", "Typographic cleanup", "Footnotes", "OCR", "Image optimization", "Accessible EPUB 3"]
 }
@@ -332,6 +347,9 @@
       <span class="dot">·</span>
       <span class="tr">Free</span>
     </div>
+    <p class="apk-teaser">
+      <span class="fl">✽</span> If the browser feels tight, Colophon also comes as a <strong>native Android app</strong>: <a href="#install">head to Chapter IV for the APK</a>.
+    </p>
   </section>
 
   <!-- Capitolo I — Il flusso -->
@@ -541,12 +559,24 @@
       <h2>A real app, no store required</h2>
       <p class="block-sub">
 
-        Install it on your device: icon, shortcuts and automatic updates, bypassing any store.
+        In the browser or as an Android app: icon, shortcuts and automatic updates, bypassing any store.
       </p>
     </div>
     <div class="install-grid">
       <div class="col reveal">
-        <h3>Android / Desktop</h3>
+        <h3>Android · native app <span class="badge-new">New</span></h3>
+        <div class="apk-dl">
+          <a class="btn-apk" href="https://github.com/elsewhere-s0ph/Colophon/releases/latest/download/Colophon.apk" target="_blank" rel="noopener">↓ Download the APK · 5 MB</a>
+          <p class="apk-meta"><b>Signed and verifiable</b> · Android 5.0+ · updates from inside the app</p>
+        </div>
+        <ol>
+          <li>Download the APK from the project's <strong>GitHub releases</strong></li>
+          <li>Open it and confirm: Android will ask once to allow "unknown apps". That's the procedure, not a scolding</li>
+          <li>Colophon sits in your drawer, next to the other apps</li>
+        </ol>
+      </div>
+      <div class="col reveal">
+        <h3>Android / Desktop · from the browser</h3>
         <ol>
           <li>Open the app in <strong>Chrome</strong> or <strong>Edge</strong></li>
           <li>Tap the <strong>"Install app"</strong> icon in the address bar</li>
@@ -594,6 +624,10 @@
       <details class="faq reveal">
         <summary><span class="faq-q"><span class="fn">6.</span>What language is the app in?</span></summary>
         <p>Italian and English, interface included: you pick one on first launch and can change it anytime. The spell checker speaks both, and proper «guillemets» work in any language that deserves them.</p>
+      </details>
+      <details class="faq reveal">
+        <summary><span class="faq-q"><span class="fn">7.</span>Is the APK trustworthy? Do I need the Play Store?</span></summary>
+        <p>No store needed: the app installs in two taps from the studio's signed file, published in the project's GitHub releases alongside its SHA-256 hash. The code is open and updates arrive from inside the app — no store in the middle, by choice.</p>
       </details>
     </div>
   </section>
