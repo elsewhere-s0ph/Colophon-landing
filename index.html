@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Colophon — EPUB editor nel tuo browser</title>
-<meta name="description" content="Colophon è un editor EPUB interamente nel browser: metadati, pulizia tipografica, note, OCR, ottimizzazione immagini, EPUB 3 e accessibilità. Nessun account, nessun upload, il libro resta tuo." />
+<meta name="description" content="Colophon è un editor EPUB interamente nel browser: metadati, pulizia tipografica, note, OCR, ottimizzazione immagini, EPUB 3 e accessibilità. Nessun account, nessun upload, il libro resta tuo. Disponibile anche come app Android (APK)." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#f8f2e7" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#191611" media="(prefers-color-scheme: dark)" />
@@ -229,6 +229,21 @@
   .install-grid li { color: var(--ink-soft); line-height: 1.65; font-size: .97rem; }
   .install-grid li strong { color: var(--ink); }
 
+  /* --- APK Android: download nativo --- */
+  .apk-dl { margin-top: 1.2rem; display: grid; gap: .45rem; justify-items: start; }
+  .apk-dl .btn-apk { width: 100%; max-width: 20rem; }
+  .btn-apk { background: var(--accent); color: #f8f2e7; border-radius: 2px; padding: 1rem 1.6rem; font-weight: 700; letter-spacing: .05em; font-size: .95rem; text-decoration: none; font-family: var(--font-sans); display: inline-block; text-align: center; transition: filter .15s; }
+  .btn-apk:hover { filter: brightness(1.12); }
+  :root[data-theme="dark"] .btn-apk { color: #10201f; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-apk { color: #10201f; } }
+  .badge-new { display: inline-block; margin-left: .5rem; vertical-align: .15em; font-family: var(--font-sans); font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #191611; background: var(--amber-fill); padding: .18rem .5rem; border-radius: 2px; }
+  .apk-meta { font-size: .78rem; color: var(--ink-soft); letter-spacing: .02em; line-height: 1.6; }
+  .apk-meta b { color: var(--ink); }
+  .apk-teaser { margin-top: 1.6rem; font-size: .95rem; color: var(--ink-soft); text-align: center; }
+  .apk-teaser .fl { color: var(--amber); }
+  .apk-teaser strong { color: var(--ink); }
+  .apk-teaser a { color: var(--accent); font-weight: 700; text-underline-offset: 3px; }
+
   /* --- FAQ: note a margine --- */
   .faq-list { max-width: 46rem; margin: 3rem auto 0; }
   details.faq { border-top: 1px solid var(--hairline); padding: 1.25rem 0; }
@@ -273,10 +288,10 @@
   "@type": "SoftwareApplication",
   "name": "Colophon",
   "applicationCategory": "UtilitiesApplication",
-  "operatingSystem": "Any",
+  "operatingSystem": "Web browser, Android 5.0+",
   "inLanguage": "it",
   "url": "https://colophon-editor.pages.dev/",
-  "description": "Colophon è un editor EPUB interamente nel browser: metadati, pulizia tipografica, note, OCR, ottimizzazione immagini, EPUB 3 e accessibilità. Nessun account, nessun upload, il libro resta tuo.",
+  "description": "Colophon è un editor EPUB interamente nel browser: metadati, pulizia tipografica, note, OCR, ottimizzazione immagini, EPUB 3 e accessibilità. Nessun account, nessun upload, il libro resta tuo. Disponibile anche come app Android (APK).",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
   "featureList": ["Metadati EPUB", "Pulizia tipografica", "Note a piè di pagina", "OCR", "Ottimizzazione immagini", "EPUB 3 accessibile"]
 }
@@ -329,6 +344,9 @@
       <span class="dot">·</span>
       <span class="tr">Gratis</span>
     </div>
+    <p class="apk-teaser">
+      <span class="fl">✽</span> Se il browser ti sta stretto, Colophon esiste anche come <strong>app Android nativa</strong>: <a href="#install">al Capitolo IV trovi l'APK</a>.
+    </p>
   </section>
 
   <!-- Capitolo I — Il flusso -->
@@ -519,12 +537,24 @@
       <p class="kicker"><span class="n">Capitolo IV</span> — Installazione</p>
       <h2>Un'app a tutti gli effetti</h2>
       <p class="block-sub">
-        Installala sul tuo dispositivo: icona, scorciatoie e aggiornamenti automatici, senza passare da uno store.
+        Nel browser o come app Android: icona, scorciatoie e aggiornamenti automatici, senza passare da uno store.
       </p>
     </div>
     <div class="install-grid">
       <div class="col reveal">
-        <h3>Android / Desktop</h3>
+        <h3>Android · app nativa <span class="badge-new">Nuovo</span></h3>
+        <div class="apk-dl">
+          <a class="btn-apk" href="https://github.com/elsewhere-s0ph/Colophon/releases/latest/download/Colophon.apk" target="_blank" rel="noopener">↓ Scarica l'APK · 5 MB</a>
+          <p class="apk-meta"><b>Firmato e verificabile</b> · Android 5.0+ · aggiornamenti dall'interno dell'app</p>
+        </div>
+        <ol>
+          <li>Scarica l'APK dalle <strong>release GitHub</strong> del progetto</li>
+          <li>Aprilo e conferma: Android chiederà una volta sola di consentire le «app sconosciute». È la procedura, non un rimprovero</li>
+          <li>Trovi Colophon nel drawer, accanto alle altre app</li>
+        </ol>
+      </div>
+      <div class="col reveal">
+        <h3>Android / Desktop · dal browser</h3>
         <ol>
           <li>Apri l'app in <strong>Chrome</strong> o <strong>Edge</strong></li>
           <li>Nella barra degli indirizzi tocca l'icona <strong>«Installa app»</strong></li>
@@ -572,6 +602,10 @@
       <details class="faq reveal">
         <summary><span class="faq-q"><span class="fn">6.</span>In quale lingua è l'app?</span></summary>
         <p>Italiano e inglese, interfaccia inclusa: la scegli al primo avvio e la cambi quando vuoi. Il controllo ortografico conosce entrambe, e le virgolette «giuste» funzionano in ogni lingua le meriti.</p>
+      </details>
+      <details class="faq reveal">
+        <summary><span class="faq-q"><span class="fn">7.</span>L'APK è affidabile? Serve il Play Store?</span></summary>
+        <p>No, non serve: l'app si installa in due tocchi dal file firmato dello studio, pubblicato nelle release GitHub del progetto insieme al suo hash SHA-256. Il codice è aperto e gli aggiornamenti arrivano da dentro l'app, senza store di mezzo — per scelta.</p>
       </details>
     </div>
   </section>
