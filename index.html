@@ -232,10 +232,10 @@
   /* --- APK Android: download nativo --- */
   .apk-dl { margin-top: 1.2rem; display: grid; gap: .45rem; justify-items: start; }
   .apk-dl .btn-apk { width: 100%; max-width: 20rem; }
-  .btn-apk { background: var(--accent); color: #f8f2e7; border-radius: 2px; padding: 1rem 1.6rem; font-weight: 700; letter-spacing: .05em; font-size: .95rem; text-decoration: none; font-family: var(--font-sans); display: inline-block; text-align: center; transition: filter .15s; }
-  .btn-apk:hover { filter: brightness(1.12); }
-  :root[data-theme="dark"] .btn-apk { color: #10201f; }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-apk { color: #10201f; } }
+  .btn-apk { background: var(--btn-bg); color: var(--btn-fg); border-radius: 2px; padding: 1rem 1.6rem; font-weight: 700; letter-spacing: .05em; font-size: .95rem; text-decoration: none; font-family: var(--font-sans); display: inline-block; text-align: center; transition: background .15s, color .15s; }
+  .btn-apk:hover { background: var(--accent); color: #fff; }
+  :root[data-theme="dark"] .btn-apk:hover { color: #10201f; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-apk:hover { color: #10201f; } }
   .badge-new { display: inline-block; margin-left: .5rem; vertical-align: .15em; font-family: var(--font-sans); font-size: .62rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #191611; background: var(--amber-fill); padding: .18rem .5rem; border-radius: 2px; }
   .apk-meta { font-size: .78rem; color: var(--ink-soft); letter-spacing: .02em; line-height: 1.6; }
   .apk-meta b { color: var(--ink); }
